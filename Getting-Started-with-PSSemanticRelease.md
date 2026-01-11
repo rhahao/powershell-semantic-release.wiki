@@ -1,5 +1,3 @@
-# Getting Started with PSSemanticRelease
-
 ## Installation
 
 ```powershell
